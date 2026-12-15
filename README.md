@@ -3,9 +3,9 @@
 [![Data DOI](https://img.shields.io/badge/data-10.5281%2Fzenodo.24136844-blue)](https://doi.org/10.5281/zenodo.24136844)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-This repository holds the code used to analyse the data of the GOT experiment. Juvenile rainbow trout
-(*Oncorhynchus mykiss*) were reared for 40 days with (Exercise) or without (Control) water flow. They then
-received an acetic-acid injection in the lips and spent 1 h in groups of four in an arena that either offered
+This repository holds the code used to analyse the data of the experiment described in the currently unpublished manuscript "Swimming exercise-induced coping with injection procedures in domesticated rainbow trout: behavioural, endocrine and neurochemical responses". 
+Juvenile rainbow trout (*Oncorhynchus mykiss*) were reared for 40 days with (Exercise) or without (Control) water flow. 
+They then received an acetic-acid injection in the lips and spent 1 h in groups of four in an arena that either offered
 a flow zone (Exercise Choice) or did not (No Choice). That gives a 2 × 2 design with 12 trials and 48 fish.
 
 The code is organised in the order the article describes the analysis. Section numbers below
